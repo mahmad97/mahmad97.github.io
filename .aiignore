@@ -1,0 +1,19 @@
+# Files AI agents should not read or edit. Read the sources instead.
+
+# Installed and generated
+node_modules/
+build/
+.react-router/
+package-lock.json
+
+# LaTeX output: docs/*.tex are the sources, the PDFs are built in CI
+docs/*
+!docs/*.tex
+public/*.pdf
+
+# Binary images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ico

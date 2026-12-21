@@ -10,11 +10,12 @@ things so they stop taking up head space.
   backlog under its area. New idea with no obvious home → [Ideas](#ideas).
 - Keep items to a line or two. Add a `—` note only when the _why_ isn't obvious
   in six months.
-- Prefix with `@claude` if it's something to hand to Claude Code directly.
+- Prefix with `@agent` if it's something to hand to a coding agent directly.
 
 ## Up next
 
-- [ ] Nothing open right now.
+- [ ] Push the `docs/cv.tex` edits from the other machine. Until then, don't edit
+      `cv.tex` in this checkout.
 
 ## Accessibility
 
@@ -41,7 +42,8 @@ From a rendered-page audit (Chrome, 1440px and 390px, both themes).
 
 ## Code health
 
-- [ ] Nothing open right now.
+- [ ] Push the `docs/cv.tex` edits from the other machine. Until then, don't edit
+      `cv.tex` in this checkout.
 
 ## Content
 
@@ -69,7 +71,8 @@ From a rendered-page audit (Chrome, 1440px and 390px, both themes).
 Title, description, Open Graph, Twitter, and canonical tags come from each
 route's `meta` and `links` exports — see `src/utils/meta.ts`.
 
-- [ ] Nothing open right now.
+- [ ] Push the `docs/cv.tex` edits from the other machine. Until then, don't edit
+      `cv.tex` in this checkout.
 
 ## Quality & infra
 
@@ -89,7 +92,7 @@ route's `meta` and `links` exports — see `src/utils/meta.ts`.
 
 Unfiltered. Half of these should never be built.
 
-- [ ] Citation counts pulled from Scholar — needs a build-time fetch; CLAUDE.md
+- [ ] Citation counts pulled from Scholar — needs a build-time fetch; AGENTS.md
       rules out runtime API calls
 - [ ] Talks / posters page (slides as PDFs alongside the CV)
 - [ ] Dark-mode-aware OG image generated at build time

@@ -1,10 +1,14 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for AI coding agents working in this repository. This file covers how the codebase works; alongside it:
 
-## Backlog
+- `PREFERENCES.md` — how the owner wants agents to work: commits, writing, review judgement. Read it before committing or writing copy.
+- `TODO.md` — pending tasks, ideas, and settled decisions. Read it when asked what to work on next; when a task is finished, tick it there and move it to the `## Done` section with the date.
+- `.aiignore` — generated, installed and binary files. Don't read or edit them; read the sources they come from.
 
-`TODO.md` at the repo root tracks pending tasks and ideas. Read it when asked what to work on next, and when a task is finished, tick it there and move it to the `## Done` section with the date.
+## Checks
+
+Before calling a change done, run what CI runs on every PR and push to `main`: `npm run format:check`, `npm run lint`, `npm run build`. Run `npm run format` to fix formatting.
 
 ## Commands
 
@@ -50,6 +54,8 @@ Current pages: `/` (Home), `/publications`, `/projects`, `/services`, `/news`, `
 **SVG imports:** Use SVGR — SVGs can be imported as React components via `import Logo from '@/assets/logo.svg?react'`.
 
 **TypeScript:** Strict mode with `noUnusedLocals` and `noUnusedParameters` enforced — all unused variables will cause build errors.
+
+`tsc` is TypeScript 7, installed under the alias `@typescript/native`. The `typescript` entry in `package.json` is deliberately `@typescript/typescript6`: typescript-eslint needs the TS 6 API and refuses to load on 7. Don't replace it with plain `typescript@7` — lint breaks.
 
 ## Deployment
 

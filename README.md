@@ -29,12 +29,3 @@ npm run preview  # Preview production build at localhost:3000
 | Package Manager | [npm](https://www.npmjs.com/)                                                      |
 | Deployment      | [GitHub Actions](https://github.com/features/actions)                              |
 | Typesetting     | [LaTeX](https://www.latex-project.org/)                                            |
-
-## Development Tools
-
-| Category        | Technology                                |
-| --------------- | ----------------------------------------- |
-| Editor/IDE      | [VS Code](https://code.visualstudio.com/) |
-| AI Assist       | [Claude](https://claude.ai/)              |
-| Version Control | [Git](https://git-scm.com/)               |
-| Repository      | [GitHub](https://github.com/)             |
